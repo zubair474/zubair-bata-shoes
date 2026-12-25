@@ -1,0 +1,66 @@
+[
+  {
+    "id": 0,
+    "name": "Classic Brown Derby",
+    "cat": "Men",
+    "price": 6999,
+    "off": 15,
+    "bg": "#7b1fa2"
+  },
+  {
+    "id": 1,
+    "name": "Buckle Loafer",
+    "cat": "Men",
+    "price": 4999,
+    "off": 20,
+    "bg": "#c2185b"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Runner",
+    "cat": "Sports",
+    "price": 11999,
+    "off": 10,
+    "bg": "#0369a1"
+  },
+  {
+    "id": 3,
+    "name": "Power Casual Sneaker",
+    "cat": "Men",
+    "price": 4499,
+    "off": 25,
+    "bg": "#047857"
+  },
+  {
+    "id": 4,
+    "name": "Sparx Slides",
+    "cat": "Men",
+    "price": 1999,
+    "off": 10,
+    "bg": "#ea580c"
+  },
+  {
+    "id": 5,
+    "name": "Power Blue Runner",
+    "cat": "Sports",
+    "price": 7999,
+    "off": 15,
+    "bg": "#4338ca"
+  },
+  {
+    "id": 6,
+    "name": "Bata Strap Sandal",
+    "cat": "Men",
+    "price": 3499,
+    "off": 20,
+    "bg": "#b91c1c"
+  },
+  {
+    "id": 7,
+    "name": "Navy Buckle Slides",
+    "cat": "Men",
+    "price": 1499,
+    "off": 10,
+    "bg": "#0f766e"
+  }
+]

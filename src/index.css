@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:#22062f;color:#fff7e8;margin:0}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif}
+.frame{border:10px solid;border-image:linear-gradient(135deg,#8a5a12,#ffe69a,#b9811f,#fff2bd,#8a5a12) 1}
+@keyframes pop{from{opacity:0;transform:translateX(70px) rotate(8deg) scale(.7)}to{opacity:1;transform:none}}
+@keyframes walk{0%,100%{transform:translateX(-30px) rotate(-10deg)}50%{transform:translateX(30px) rotate(8deg)}}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@keyframes openL{to{transform:translateX(-101%)}}
+@keyframes openR{to{transform:translateX(101%)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body{background:#fff;color:#000}.noprint{display:none!important}.sheet{position:static!important;background:#fff!important;padding:0!important}}
