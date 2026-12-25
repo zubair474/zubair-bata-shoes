@@ -130,6 +130,9 @@ app.patch("/api/sales/:no/delivered", (req, res) => {
 // Serve production frontend
 app.use(express.static(path.join(root, "dist")));
 
-app.listen(4000, "127.0.0.1", () => {
-  console.log("Backend running on http://localhost:4000");
+const PORT = process.env.PORT || 4000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Backend running on port ${PORT}`);
+});
 });
