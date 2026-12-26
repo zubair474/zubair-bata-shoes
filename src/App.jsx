@@ -67,7 +67,7 @@ function App(){
 
  if(pct<100)return <div className="h-screen flex flex-col items-center justify-center gap-6 bg-gradient-to-br from-purple-950 via-fuchsia-800 to-orange-500">
   <div style={{animation:"walk 1.2s ease-in-out infinite"}}><Art s={SHOES[2]} cls="w-48"/></div>
-  <h1 className="text-4xl font-black text-center">Zubair Bata Shoes</h1>
+  <h1 className="text-4xl font-black text-center">Umair Bata Shoes</h1>
   <div className="w-64 h-2 bg-white/20 rounded-full"><div className="h-2 rounded-full bg-amber-300" style={{width:pct+"%"}}/></div>
   <p>Polishing your shoes… {pct}%</p></div>;
 
@@ -76,7 +76,7 @@ function App(){
  {party&&<div className="noprint pointer-events-none fixed inset-0 z-50 overflow-hidden">{Array.from({length:60},(_,k)=><i key={k} className="absolute -top-4 w-2 h-4" style={{left:(k*37)%100+"%",background:`hsl(${k*47},90%,60%)`,animation:`fall ${1.5+(k%5)*.3}s ${(k%7)*.1}s linear forwards`}}/>)}</div>}
  <div className={bill?"noprint":""}>
   <nav className="noprint flex flex-wrap justify-between items-center gap-3 p-4">
-   <b className="serif text-2xl text-amber-300">Zubair Bata Shoes</b>
+   <b className="serif text-2xl text-amber-300">Umair Bata Shoes</b>
    <div className="flex gap-4"><a href="#shop">Shoes</a><a href="#pos">Bill ({cart.length})</a><a href="#sales">Sales</a></div>
   </nav>
 
@@ -149,7 +149,7 @@ function App(){
 
  {bill&&<div className="sheet fixed inset-0 z-40 bg-black/80 overflow-auto p-4">
   <div className="bg-white text-black max-w-sm mx-auto p-6 text-sm">
-   <h2 className="text-2xl text-center">Zubair Bata Shoes</h2>
+   <h2 className="text-2xl text-center">Umair Bata Shoes</h2>
    <p className="text-center mb-3">Receipt {bill.no}<br/>{bill.date}</p>
    <p>{bill.cust.name||"Walk-in customer"} {bill.cust.phone}<br/>{bill.cust.mode}, paid by {bill.cust.pay}<br/>{bill.fee||bill.cust.mode==="Home delivery"?bill.cust.address:""}</p>
    <hr className="my-2"/>{bill.lines.map(l=><p key={l.key} className="flex justify-between"><span>{l.name} (size {l.size}) × {l.qty}</span><span>{rs(l.unit*l.qty)}</span></p>)}<hr className="my-2"/>
